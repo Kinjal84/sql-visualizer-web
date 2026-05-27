@@ -1,0 +1,32 @@
+:root {
+  --background: #0b1020;
+  --surface: #111a34;
+  --surface-2: #162044;
+  --text: #e7ecff;
+  --muted: #9aa8d3;
+  --primary: #4f8cff;
+  --border: #27335f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(1200px 800px at 20% -20%, #22376f 0%, var(--background) 55%);
+  color: var(--text);
+  font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+}
